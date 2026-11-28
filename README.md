@@ -1,7 +1,9 @@
 
 <!-- ================= MASTER HEAD ================= -->
 
-[![MasterHead](https://github.com/usrxerror/usrxerror/blob/main/wallpapers/2.gif?raw=true)](https://github.com/usrxerror)
+[![MasterHead](https://github.com/usrx404/usrx404/blob/main/wallpapers/2.gif?raw=true)](https://github.com/usrx404)
+
+<!-- ================= WORKING ON ================= -->
 
 <samp>
 
@@ -22,17 +24,17 @@
 <!-- ================= PROFILE VIEWS ================= -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=usrxerror&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=usrx404&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views"/>
 </p>
 
 <!-- ================= CONNECT ================= -->
 
 <div align="center">
 
-<h2>Connect with me</h2>
+<h2 align="center">Connect with me</h2>
 
 <a href="https://discord.com/users/996236902049005598">
-  <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </a>
 
 </div>
@@ -41,7 +43,7 @@
 
 <div align="center">
 
-<h2>Tech-Stack and Tools</h2>
+<h2 align="center">Tech-Stack and Tools</h2>
 
 <br/>
 
@@ -98,19 +100,23 @@
 
 </div>
 
-<!-- ================= GITHUB PROFILE ================= -->
+<!-- ================= GITHUB PROFILE SUMMARY ================= -->
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=usrxerror&theme=2077" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=usrx404&theme=2077" width="100%" alt="GitHub Profile Details"/>
 
 </div>
 
-<!-- ================= RANDOM DEV QUOTE ================= -->
+<!-- ================= 10TH GRADE QUOTE ================= -->
 
-<h2 align="center">Random Dev Quote</h2>
+<h2 align="center">✍️ Random Dev Quote</h2>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="100%"/>
+<p align="center">
+  <i>"In my 10th grade, I took a computer course and that was like lightning striking."</i>
+  <br/>
+  <b>— Inspired by Ted Nelson's quote</b>
+</p>
 
 <!-- ================= FOOTER ================= -->
 
